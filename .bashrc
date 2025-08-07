@@ -121,10 +121,12 @@ alias tmuxc='nvim ~/.config/tmux/tmux.conf'
 
 alias tmuxr='tmux source-file ~/.config/tmux/tmux.conf'
 
-alias mypytest='PYTHONPATH=/home/aranchev/projects/pytest_fundamental pytest'
+alias mypytest='PYTHONPATH=/home/aranchev/pytest_fundamental pytest'
 
-alias src='cd ~/projects/pytest_fundamental/src/_07_dictionaries/lab'
+alias src='cd ~/pytest_fundamental/src/_07_dictionaries/lab'
 
-alias test='cd ~/projects/pytest_fundamental/test/_07_dictionaries'
+alias test='cd ~/pytest_fundamental/test/_07_dictionaries'
 
 alias conf='/usr/bin/git --git-dir=$HOME/conf/ --work-tree=$HOME'
+
+#asd
