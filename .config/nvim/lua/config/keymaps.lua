@@ -17,11 +17,11 @@ vim.keymap.set("n", "<leader>d1", function()
 end, { desc = "set dir: to Obsidian vault" })
 
 vim.keymap.set("n", "<leader>d2", function()
-  vim.cmd.cd("~/repos/pytest_fundamental")
+  vim.cmd.cd("~/pytest_fundamental")
 end, { desc = "set dir: to pytest_fundamental" })
 
 vim.keymap.set("n", "<leader>d3", function()
-  vim.cmd.cd("/mnt/c/Users/Emi Nikolova/microblog")
+  vim.cmd.cd("~/microblog")
 end, { desc = "set dir: to microblog" })
 
 vim.keymap.set("n", "<leader>d4", function()
