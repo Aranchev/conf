@@ -80,25 +80,25 @@ vim.api.nvim_create_autocmd("FileType", {
 -- Keymaps
 vim.keymap.set("n", "zj", function()
   vim.cmd("silent update | edit! | normal! zR")
-  M.fold_markdown_headings({6, 5, 4, 3, 2, 1})
+  M.fold_markdown_headings({ 6, 5, 4, 3, 2, 1 })
   vim.cmd("normal! zz")
 end, { desc = "Fold headings level 1+" })
 
 vim.keymap.set("n", "zk", function()
   vim.cmd("silent update | edit! | normal! zR")
-  M.fold_markdown_headings({6, 5, 4, 3, 2})
+  M.fold_markdown_headings({ 6, 5, 4, 3, 2 })
   vim.cmd("normal! zz")
 end, { desc = "Fold headings level 2+" })
 
 vim.keymap.set("n", "zl", function()
   vim.cmd("silent update | edit! | normal! zR")
-  M.fold_markdown_headings({6, 5, 4, 3})
+  M.fold_markdown_headings({ 6, 5, 4, 3 })
   vim.cmd("normal! zz")
 end, { desc = "Fold headings level 3+" })
 
 vim.keymap.set("n", "z;", function()
   vim.cmd("silent update | edit! | normal! zR")
-  M.fold_markdown_headings({6, 5, 4})
+  M.fold_markdown_headings({ 6, 5, 4 })
   vim.cmd("normal! zz")
 end, { desc = "Fold headings level 4+" })
 
@@ -126,4 +126,3 @@ vim.keymap.set("n", "zi", function()
 end, { desc = "Fold heading above" })
 
 return {}
-
