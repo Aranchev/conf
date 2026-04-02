@@ -128,5 +128,3 @@ alias src='cd ~/pytest_fundamental/src/_07_dictionaries/mex'
 alias test='cd ~/pytest_fundamental/test'
 
 alias conf='/usr/bin/git --git-dir=$HOME/conf/ --work-tree=$HOME'
-
-#asd
